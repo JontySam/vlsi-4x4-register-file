@@ -1,0 +1,227 @@
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/mux_4x1/run_mux.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 290x358+960+540
+Mdi:ArrangeIcons
+wm geometry . 1920x938+0+31
+Mdi:ArrangeIcons
+pf:read PF:1 v(s0)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+pf:read PF:1 v(s0_bar)
+# WF:1:2
+Graph addsignal WF:1:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+wm geometry .sigmgr 467x236+501+168
+wm geometry .sigmgr 467x236+517+168
+wm geometry .sigmgr 467x236+534+170
+wm geometry .sigmgr 467x236+550+170
+wm geometry .sigmgr 467x236+601+176
+wm geometry .sigmgr 467x236+659+182
+wm geometry .sigmgr 467x236+676+182
+wm geometry .sigmgr 467x236+831+197
+wm geometry .sigmgr 467x236+840+197
+wm geometry .sigmgr 467x236+849+197
+wm geometry .sigmgr 467x236+862+197
+wm geometry .sigmgr 467x236+871+197
+wm geometry .sigmgr 467x236+886+197
+wm geometry .sigmgr 467x236+905+195
+wm geometry .sigmgr 467x236+921+191
+wm geometry .sigmgr 467x236+957+184
+wm geometry .sigmgr 467x236+970+182
+wm geometry .sigmgr 467x236+976+180
+wm geometry .sigmgr 467x236+989+178
+wm geometry .sigmgr 467x236+996+178
+wm geometry .sigmgr 467x236+1012+175
+wm geometry .sigmgr 467x236+1019+175
+wm geometry .sigmgr 467x236+1028+173
+wm geometry .sigmgr 467x236+1043+173
+wm geometry .sigmgr 467x236+1052+173
+wm geometry .sigmgr 467x236+1061+171
+wm geometry .sigmgr 467x236+1071+169
+wm geometry .sigmgr 467x236+1080+169
+wm geometry .sigmgr 467x236+1138+159
+wm geometry .sigmgr 467x236+1142+157
+wm geometry .sigmgr 467x236+1148+157
+wm geometry .sigmgr 467x236+1152+155
+wm geometry .sigmgr 467x236+1164+153
+wm geometry .sigmgr 467x236+1166+153
+wm geometry .sigmgr 467x236+1168+153
+wm geometry .sigmgr 467x236+1171+151
+wm geometry .sigmgr 467x236+1167+151
+wm geometry .sigmgr 467x236+1157+152
+wm geometry .sigmgr 467x236+1145+152
+wm geometry .sigmgr 467x236+1128+155
+wm geometry .sigmgr 467x236+1112+155
+wm geometry .sigmgr 467x236+1035+155
+wm geometry .sigmgr 467x236+943+149
+wm geometry .sigmgr 467x236+747+120
+wm geometry .sigmgr 467x236+660+106
+wm geometry .sigmgr 467x236+575+96
+Mdi:FullSize
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect AxisY(0,0) add
+# AxisY(0,0)
+Graph:DSel
+ScopeSigMgr:Reload 0 {{(1) run_mux.tr0}}
+pf:read PF:2 v(s0_bar)
+# WF:2:2
+Graph addsignal WF:2:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal4
+pf:read PF:2 v(s0)
+# WF:2:1
+Graph addsignal WF:2:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal5
+ScopeSigMgr:Unload 0 {{(1) run_mux.tr0}}
+Graph0 delsignal Signal2
+Graph0 delsignal Signal3
+Graph0 delsignal Signal4
+Graph0 delsignal Signal5
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/mux_4x1/run_mux.tr0 1 openonly
+# PF:3
+wm geometry .sigmgr._PF:3 290x358+960+540
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/mux_4x1/run_mux.tr0 1 replace
+# PF:3
+pf:read PF:3 v(s0)
+# WF:3:1
+Graph addsignal WF:3:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+pf:read PF:3 v(s0_bar)
+# WF:3:2
+Graph addsignal WF:3:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+wm geometry .sigmgr._PF:3 290x358+968+503
+wm geometry .sigmgr._PF:3 290x358+972+501
+wm geometry .sigmgr._PF:3 290x358+976+497
+wm geometry .sigmgr._PF:3 290x358+980+495
+wm geometry .sigmgr._PF:3 290x358+992+488
+wm geometry .sigmgr._PF:3 290x358+999+484
+wm geometry .sigmgr._PF:3 290x358+1005+479
+wm geometry .sigmgr._PF:3 290x358+1012+477
+wm geometry .sigmgr._PF:3 290x358+1025+468
+wm geometry .sigmgr._PF:3 290x358+1039+461
+wm geometry .sigmgr._PF:3 290x358+1045+457
+wm geometry .sigmgr._PF:3 290x358+1052+452
+wm geometry .sigmgr._PF:3 290x358+1059+450
+wm geometry .sigmgr._PF:3 290x358+1232+330
+wm geometry .sigmgr._PF:3 290x358+1236+326
+wm geometry .sigmgr._PF:3 290x358+1240+321
+wm geometry .sigmgr._PF:3 290x358+1244+317
+wm geometry .sigmgr._PF:3 290x358+1249+313
+wm geometry .sigmgr._PF:3 290x358+1258+302
+wm geometry .sigmgr._PF:3 290x358+1263+298
+wm geometry .sigmgr._PF:3 290x358+1275+281
+wm geometry .sigmgr._PF:3 290x358+1281+273
+wm geometry .sigmgr._PF:3 290x358+1283+271
+wm geometry .sigmgr._PF:3 290x358+1285+270
+wm geometry .sigmgr._PF:3 290x358+1286+264
+wm geometry .sigmgr._PF:3 290x358+1288+262
+wm geometry .sigmgr._PF:3 290x358+1290+259
+wm geometry .sigmgr._PF:3 290x358+1290+257
+wm geometry .sigmgr._PF:3 290x358+1291+256
+wm geometry .sigmgr._PF:3 290x358+1293+251
+wm geometry .sigmgr._PF:3 290x358+1295+246
+wm geometry .sigmgr._PF:3 290x358+1295+244
+wm geometry .sigmgr._PF:3 290x358+1297+239
+wm geometry .sigmgr._PF:3 290x358+1297+235
+wm geometry .sigmgr._PF:3 290x358+1298+233
+wm geometry .sigmgr._PF:3 290x358+1298+223
+wm geometry .sigmgr._PF:3 290x358+1300+219
+wm geometry .sigmgr._PF:3 290x358+1302+211
+wm geometry .sigmgr._PF:3 290x358+1304+206
+wm geometry .sigmgr._PF:3 290x358+1304+202
+wm geometry .sigmgr._PF:3 290x358+1304+198
+wm geometry .sigmgr._PF:3 290x358+1304+195
+wm geometry .sigmgr._PF:3 290x358+1304+191
+wm geometry .sigmgr._PF:3 290x358+1304+188
+wm geometry .sigmgr._PF:3 290x358+1304+184
+wm geometry .sigmgr._PF:3 290x358+1304+183
+wm geometry .sigmgr._PF:3 290x358+1304+181
+wm geometry .sigmgr._PF:3 290x358+1303+181
+wm geometry .sigmgr._PF:3 290x358+1302+181
+wm geometry .sigmgr._PF:3 290x358+1302+179
+wm geometry .sigmgr._PF:3 290x358+1300+179
+wm geometry .sigmgr._PF:3 290x358+1298+179
+wm geometry .sigmgr._PF:3 290x358+1297+178
+wm geometry .sigmgr._PF:3 290x358+1295+178
+wm geometry .sigmgr._PF:3 290x358+1293+178
+wm geometry .sigmgr._PF:3 290x358+1290+176
+wm geometry .sigmgr._PF:3 290x358+1286+174
+wm geometry .sigmgr._PF:3 290x358+1281+172
+wm geometry .sigmgr._PF:3 290x358+1279+171
+wm geometry .sigmgr._PF:3 290x358+1274+171
+wm geometry .sigmgr._PF:3 290x358+1267+167
+wm geometry .sigmgr._PF:3 290x358+1262+165
+wm geometry .sigmgr._PF:3 290x358+1258+165
+wm geometry .sigmgr._PF:3 290x358+1256+165
+wm geometry .sigmgr._PF:3 290x358+1253+165
+wm geometry .sigmgr._PF:3 290x358+1250+165
+wm geometry .sigmgr._PF:3 290x358+1249+165
+wm geometry .sigmgr._PF:3 290x358+1245+165
+wm geometry .sigmgr._PF:3 290x358+1243+165
+wm geometry .sigmgr._PF:3 290x358+1242+165
+wm geometry .sigmgr._PF:3 290x358+1240+165
+wm geometry .sigmgr._PF:3 290x358+1238+165
+wm geometry .sigmgr._PF:3 290x358+1237+165
+wm geometry .sigmgr._PF:3 290x358+1237+164
+wm geometry .sigmgr._PF:3 290x358+1235+164
+wm geometry .sigmgr._PF:3 290x358+1233+164
+wm geometry .sigmgr._PF:3 290x358+1232+161
+wm geometry .sigmgr._PF:3 290x358+1230+161
+wm geometry .sigmgr._PF:3 290x358+1228+159
+wm geometry .sigmgr._PF:3 290x358+1226+159
+wm geometry .sigmgr._PF:3 290x358+1225+159
+wm geometry .sigmgr._PF:3 290x358+1223+159
+wm geometry .sigmgr._PF:3 290x358+1221+157
+wm geometry .sigmgr._PF:3 290x358+1220+157
+wm geometry .sigmgr._PF:3 290x358+1218+157
+wm geometry .sigmgr._PF:3 290x358+1216+156
+wm geometry .sigmgr._PF:3 290x358+1214+156
+wm geometry .sigmgr._PF:3 290x358+1214+154
+wm geometry .sigmgr._PF:3 290x358+1213+154
+wm geometry .sigmgr._PF:3 290x358+1211+154
+wm geometry .sigmgr._PF:3 290x358+1209+154
+wm geometry .sigmgr._PF:3 290x358+1208+154
+wm geometry .sigmgr._PF:3 290x358+1208+152
+wm geometry .sigmgr._PF:3 290x358+1206+152
+wm geometry .sigmgr._PF:3 290x358+1204+152
+wm geometry .sigmgr._PF:3 290x358+1203+152
+wm geometry .sigmgr._PF:3 290x358+1201+152
+wm geometry .sigmgr._PF:3 290x358+1199+152
+wm geometry .sigmgr._PF:3 290x358+1197+152
+wm geometry .sigmgr._PF:3 290x358+1196+152
+wm geometry .sigmgr._PF:3 290x358+1194+152
+wm geometry .sigmgr._PF:3 290x358+1192+152
+wm geometry .sigmgr._PF:3 290x358+1191+151
+wm geometry .sigmgr._PF:3 290x358+1189+151
+wm geometry .sigmgr._PF:3 290x358+1187+151
+wm geometry .sigmgr._PF:3 290x358+1185+151
+wm geometry .sigmgr._PF:3 290x358+1186+153
+wm geometry .sigmgr._PF:3 290x358+1186+155
+pf:read PF:3 v(s1)
+# WF:3:3
+Graph addsignal WF:3:3 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal2
+pf:read PF:3 v(s1_bar)
+# WF:3:4
+Graph addsignal WF:3:4 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal3
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal3 add
+# Signal3
+Graph sigconfig Signal3 -region 2 -rgnindex 1
+Graph:DSel
+ScopeSigMgr:Reload 0 {{(1) run_mux.tr0}}
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal5 add
+# Signal5
+Graph sigconfig Signal5 -region 0 -rgnindex 1
+Graph:DSel
+ScopeSigMgr:Unload 0 {{(1) run_mux.tr0}}
+Graph0 delsignal Signal4
+Graph0 delsignal Signal5
+Graph0 delsignal Signal6
+Graph0 delsignal Signal7

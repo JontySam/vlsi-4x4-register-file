@@ -1,0 +1,120 @@
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/2x4_decoder/run_decoder.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 290x358+960+540
+pf:read PF:1 v(a0)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+pf:read PF:1 v(a1)
+# WF:1:2
+Graph addsignal WF:1:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+pf:read PF:1 v(y0)
+# WF:1:3
+Graph addsignal WF:1:3 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal2
+pf:read PF:1 v(y1)
+# WF:1:4
+Graph addsignal WF:1:4 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal3
+pf:read PF:1 v(y1)
+# WF:1:4
+Graph addsignal WF:1:4 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal4
+pf:read PF:1 v(y3)
+# WF:1:5
+Graph addsignal WF:1:5 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal5
+ScopeSigMgr:Reload 0 {{(1) run_decoder.tr0}}
+Mdi:Move 120 17
+wm geometry .sigmgr 467x236+435+173
+wm geometry .sigmgr 467x236+438+174
+wm geometry .sigmgr 467x236+440+175
+wm geometry .sigmgr 467x236+442+176
+wm geometry .sigmgr 467x236+444+178
+wm geometry .sigmgr 467x236+446+179
+wm geometry .sigmgr 467x236+453+183
+wm geometry .sigmgr 467x236+458+185
+wm geometry .sigmgr 467x236+460+187
+wm geometry .sigmgr 467x236+461+188
+wm geometry .sigmgr 467x236+462+188
+wm geometry .sigmgr 467x236+465+190
+wm geometry .sigmgr 467x236+467+191
+wm geometry .sigmgr 467x236+470+192
+wm geometry .sigmgr 467x236+477+194
+wm geometry .sigmgr 467x236+509+207
+wm geometry .sigmgr 467x236+558+224
+wm geometry .sigmgr 467x236+611+239
+wm geometry .sigmgr 467x236+625+242
+wm geometry .sigmgr 467x236+674+255
+wm geometry .sigmgr 467x236+779+282
+wm geometry .sigmgr 467x236+786+284
+wm geometry .sigmgr 467x236+792+286
+wm geometry .sigmgr 467x236+818+291
+wm geometry .sigmgr 467x236+825+292
+wm geometry .sigmgr 467x236+887+302
+wm geometry .sigmgr 467x236+905+305
+wm geometry .sigmgr 467x236+910+306
+wm geometry .sigmgr 467x236+941+314
+wm geometry .sigmgr 467x236+944+315
+wm geometry .sigmgr 467x236+981+325
+wm geometry .sigmgr 467x236+993+328
+wm geometry .sigmgr 467x236+1003+332
+wm geometry .sigmgr 467x236+1005+333
+wm geometry .sigmgr 467x236+1023+340
+wm geometry .sigmgr 467x236+1028+342
+wm geometry .sigmgr 467x236+1029+342
+wm geometry .sigmgr 467x236+1031+343
+wm geometry .sigmgr 467x236+1035+344
+wm geometry .sigmgr 467x236+1039+345
+wm geometry .sigmgr 467x236+1040+345
+wm geometry .sigmgr 467x236+1048+347
+wm geometry .sigmgr 467x236+1051+347
+wm geometry .sigmgr 467x236+1053+347
+wm geometry .sigmgr 467x236+1062+349
+wm geometry .sigmgr 467x236+1072+350
+wm geometry .sigmgr 467x236+1075+350
+wm geometry .sigmgr 467x236+1077+350
+wm geometry .sigmgr 467x236+1080+350
+wm geometry .sigmgr 467x236+1084+350
+wm geometry .sigmgr 467x236+1087+352
+wm geometry .sigmgr 467x236+1099+352
+wm geometry .sigmgr 467x236+1102+352
+wm geometry .sigmgr 467x236+1114+352
+wm geometry .sigmgr 467x236+1115+352
+wm geometry .sigmgr 467x236+1118+353
+wm geometry .sigmgr 467x236+1124+353
+wm geometry .sigmgr 467x236+1125+353
+wm geometry .sigmgr 467x236+1126+353
+wm geometry .sigmgr 467x236+1127+353
+wm geometry .sigmgr 467x236+1129+354
+wm geometry .sigmgr 467x236+1133+354
+Mdi:FullSize
+ScopeSigMgr:Reload 0 {{(1) run_decoder.tr0}}
+pf:read PF:3 v(y2)
+# WF:3:6
+Graph addsignal WF:3:6 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal18
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal15 add
+# Signal15
+Graph sigconfig Signal15 -region 0 -rgnindex 1
+GrMeas:Delay Graph0 Signal12 Signal15 either either default default default default 0.5 0.5 xyrangeAll
+# M:0
+GrMeas:Delay Graph0 Signal15 Signal12 either either default default default default 0.5 0.5 xyrangeAll
+# M:1
+Graph:DSel
+GrMeas:Select Graph0 M:0 4
+Graph delsignal selected
+Graph:DSel
+GrMeas:Select Graph0 M:1 6
+GrMeas:HideResult Graph0 M:1 6
+GrMeas:ShowResult Graph0 M:1 6
+GrMeas:Select Graph0 M:1 6 1
+GrMeas:HideResult Graph0 M:1 6
+GrMeas:ShowResult Graph0 M:1 6
+GrMeas:Select Graph0 M:1 6 1
+GrMeas:HideResult Graph0 M:1 6
+GrMeas:ShowResult Graph0 M:1 6
+GrMeas:Select Graph0 M:1 6 1

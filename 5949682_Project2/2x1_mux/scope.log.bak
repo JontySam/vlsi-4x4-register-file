@@ -1,0 +1,69 @@
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/2x1_mux/run_mux.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 290x358+960+540
+pf:read PF:1 v(y)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+pf:read PF:1 v(a0)
+# WF:1:2
+Graph addsignal WF:1:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+pf:read PF:1 v(a1)
+# WF:1:3
+Graph addsignal WF:1:3 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal2
+pf:read PF:1 v(s0)
+# WF:1:4
+Graph addsignal WF:1:4 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal3
+wm geometry .sigmgr 467x236+430+170
+wm geometry .sigmgr 467x236+431+170
+wm geometry .sigmgr 467x236+432+171
+wm geometry .sigmgr 467x236+433+172
+wm geometry .sigmgr 467x236+436+174
+wm geometry .sigmgr 467x236+437+174
+wm geometry .sigmgr 467x236+438+174
+wm geometry .sigmgr 467x236+440+175
+wm geometry .sigmgr 467x236+442+176
+wm geometry .sigmgr 467x236+460+184
+wm geometry .sigmgr 467x236+463+185
+wm geometry .sigmgr 467x236+468+186
+wm geometry .sigmgr 467x236+469+186
+wm geometry .sigmgr 467x236+473+187
+wm geometry .sigmgr 467x236+475+188
+wm geometry .sigmgr 467x236+476+188
+wm geometry .sigmgr 467x236+478+189
+wm geometry .sigmgr 467x236+492+192
+wm geometry .sigmgr 467x236+495+192
+wm geometry .sigmgr 467x236+496+192
+wm geometry .sigmgr 467x236+497+193
+wm geometry .sigmgr 467x236+498+193
+wm geometry .sigmgr 467x236+499+193
+wm geometry .sigmgr 467x236+502+194
+wm geometry .sigmgr 467x236+505+194
+wm geometry .sigmgr 467x236+506+194
+wm geometry .sigmgr 467x236+507+194
+wm geometry .sigmgr 467x236+508+194
+wm geometry .sigmgr 467x236+509+194
+wm geometry .sigmgr 467x236+510+194
+wm geometry .sigmgr 467x236+511+194
+wm geometry .sigmgr 467x236+512+194
+wm geometry .sigmgr 467x236+513+194
+wm geometry .sigmgr 467x236+521+195
+wm geometry .sigmgr 467x236+523+195
+wm geometry .sigmgr 467x236+532+195
+wm geometry .sigmgr 467x236+534+195
+wm geometry .sigmgr 467x236+536+195
+wm geometry .sigmgr 467x236+538+195
+wm geometry .sigmgr 467x236+539+195
+wm geometry .sigmgr 467x236+540+195
+wm geometry .sigmgr 467x236+542+195
+wm geometry .sigmgr 467x236+550+195
+wm geometry .sigmgr 467x236+557+195
+wm geometry .sigmgr 467x236+558+195
+wm geometry .sigmgr 467x236+561+195
+wm geometry .sigmgr 467x236+562+195
+wm geometry .sigmgr 467x236+564+195
+wm geometry .sigmgr 467x236+565+195
+ScopeSigMgr:Reload 0 {{(1) run_mux.tr0}}

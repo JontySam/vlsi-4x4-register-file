@@ -1,0 +1,62 @@
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/inverter/runinv.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 290x358+960+540
+pf:read PF:1 v(a)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+pf:read PF:1 v(y)
+# WF:1:2
+Graph addsignal WF:1:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+wm geometry .sigmgr 467x236+441+168
+wm geometry .sigmgr 467x236+445+168
+wm geometry .sigmgr 467x236+481+172
+wm geometry .sigmgr 467x236+493+172
+wm geometry .sigmgr 467x236+505+172
+wm geometry .sigmgr 467x236+538+175
+wm geometry .sigmgr 467x236+596+177
+wm geometry .sigmgr 467x236+612+177
+wm geometry .sigmgr 467x236+633+177
+wm geometry .sigmgr 467x236+702+180
+wm geometry .sigmgr 467x236+756+184
+wm geometry .sigmgr 467x236+780+184
+wm geometry .sigmgr 467x236+804+187
+wm geometry .sigmgr 467x236+907+196
+wm geometry .sigmgr 467x236+929+199
+wm geometry .sigmgr 467x236+953+205
+wm geometry .sigmgr 467x236+974+208
+wm geometry .sigmgr 467x236+1055+222
+wm geometry .sigmgr 467x236+1075+224
+wm geometry .sigmgr 467x236+1084+224
+wm geometry .sigmgr 467x236+1112+226
+wm geometry .sigmgr 467x236+1116+226
+wm geometry .sigmgr 467x236+1127+226
+wm geometry .sigmgr 467x236+1141+226
+wm geometry .sigmgr 467x236+1153+226
+wm geometry .sigmgr 467x236+1157+226
+wm geometry .sigmgr 467x236+1167+226
+wm geometry .sigmgr 467x236+1171+226
+wm geometry .sigmgr 467x236+1178+226
+wm geometry .sigmgr 467x236+1188+226
+wm geometry .sigmgr 467x236+1195+226
+wm geometry .sigmgr 467x236+1217+226
+wm geometry .sigmgr 467x236+1223+226
+wm geometry .sigmgr 467x236+1232+226
+wm geometry .sigmgr 467x236+1238+226
+wm geometry .sigmgr 467x236+1263+226
+wm geometry .sigmgr 467x236+1269+226
+wm geometry .sigmgr 467x236+1279+226
+wm geometry .sigmgr 467x236+1281+226
+wm geometry .sigmgr 467x236+1284+226
+wm geometry .sigmgr 467x236+1286+226
+wm geometry .sigmgr 467x236+1288+226
+wm geometry .sigmgr 467x236+1287+226
+wm geometry .sigmgr 467x236+1284+224
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal1 add
+# Signal1
+Graph sigconfig Signal1 -region 0 -rgnindex 1
+Graph:DSel
+wm geometry .sigmgr._PF:1 290x358+957+511

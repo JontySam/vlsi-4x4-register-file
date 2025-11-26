@@ -1,0 +1,662 @@
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/Reg4X1_FINAL/run_reg.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 290x358+1280+540
+pf:read PF:1 v(data_out0)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+pf:read PF:1 v(data_out1)
+# WF:1:2
+Graph addsignal WF:1:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+pf:read PF:1 v(clk)
+# WF:1:3
+Graph addsignal WF:1:3 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal2
+pf:read PF:1 v(addr_rd0)
+# WF:1:4
+Graph addsignal WF:1:4 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal3
+pf:read PF:1 v(addr_rd1)
+# WF:1:5
+Graph addsignal WF:1:5 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal4
+pf:read PF:1 v(addr_wr0)
+# WF:1:6
+Graph addsignal WF:1:6 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal5
+pf:read PF:1 v(addr_wr1)
+# WF:1:7
+Graph addsignal WF:1:7 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal6
+Mdi:ArrangeIcons
+wm geometry . 2560x944+-1+27
+Mdi:FullSize
+wm geometry .sigmgr._PF:1 290x358+1272+530
+wm geometry .sigmgr._PF:1 290x358+1293+496
+wm geometry .sigmgr._PF:1 290x358+1320+445
+wm geometry .sigmgr._PF:1 290x358+1329+422
+wm geometry .sigmgr._PF:1 290x358+1340+397
+wm geometry .sigmgr._PF:1 290x358+1356+376
+wm geometry .sigmgr._PF:1 290x358+1359+370
+wm geometry .sigmgr._PF:1 290x358+1361+368
+wm geometry .sigmgr._PF:1 290x358+1363+365
+wm geometry .sigmgr._PF:1 290x358+1368+360
+wm geometry .sigmgr._PF:1 290x358+1378+350
+wm geometry .sigmgr._PF:1 290x358+1382+346
+wm geometry .sigmgr._PF:1 290x358+1392+335
+wm geometry .sigmgr._PF:1 290x358+1396+329
+wm geometry .sigmgr._PF:1 290x358+1399+325
+wm geometry .sigmgr._PF:1 290x358+1404+320
+wm geometry .sigmgr._PF:1 290x358+1408+315
+wm geometry .sigmgr._PF:1 290x358+1411+311
+wm geometry .sigmgr._PF:1 290x358+1413+308
+wm geometry .sigmgr._PF:1 290x358+1416+304
+wm geometry .sigmgr._PF:1 290x358+1419+301
+wm geometry .sigmgr._PF:1 290x358+1422+298
+wm geometry .sigmgr._PF:1 290x358+1424+296
+wm geometry .sigmgr._PF:1 290x358+1426+294
+wm geometry .sigmgr._PF:1 290x358+1430+292
+wm geometry .sigmgr._PF:1 290x358+1432+291
+wm geometry .sigmgr._PF:1 290x358+1433+290
+wm geometry .sigmgr._PF:1 290x358+1441+287
+wm geometry .sigmgr._PF:1 290x358+1442+287
+wm geometry .sigmgr._PF:1 290x358+1447+285
+wm geometry .sigmgr._PF:1 290x358+1458+281
+wm geometry .sigmgr._PF:1 290x358+1465+276
+wm geometry .sigmgr._PF:1 290x358+1471+273
+wm geometry .sigmgr._PF:1 290x358+1475+270
+wm geometry .sigmgr._PF:1 290x358+1478+268
+wm geometry .sigmgr._PF:1 290x358+1482+266
+wm geometry .sigmgr._PF:1 290x358+1484+264
+wm geometry .sigmgr._PF:1 290x358+1485+263
+wm geometry .sigmgr._PF:1 290x358+1486+262
+wm geometry .sigmgr._PF:1 290x358+1487+261
+wm geometry .sigmgr._PF:1 290x358+1488+260
+wm geometry .sigmgr._PF:1 290x358+1489+257
+wm geometry .sigmgr._PF:1 290x358+1489+255
+wm geometry .sigmgr._PF:1 290x358+1490+251
+wm geometry .sigmgr._PF:1 290x358+1492+246
+wm geometry .sigmgr._PF:1 290x358+1493+241
+wm geometry .sigmgr._PF:1 290x358+1494+235
+wm geometry .sigmgr._PF:1 290x358+1495+230
+wm geometry .sigmgr._PF:1 290x358+1499+223
+wm geometry .sigmgr._PF:1 290x358+1500+220
+wm geometry .sigmgr._PF:1 290x358+1503+216
+wm geometry .sigmgr._PF:1 290x358+1505+214
+wm geometry .sigmgr._PF:1 290x358+1505+211
+wm geometry .sigmgr._PF:1 290x358+1508+208
+wm geometry .sigmgr._PF:1 290x358+1510+205
+wm geometry .sigmgr._PF:1 290x358+1513+201
+wm geometry .sigmgr._PF:1 290x358+1517+197
+wm geometry .sigmgr._PF:1 290x358+1519+195
+wm geometry .sigmgr._PF:1 290x358+1520+194
+wm geometry .sigmgr._PF:1 290x358+1522+194
+wm geometry .sigmgr._PF:1 290x358+1524+194
+wm geometry .sigmgr._PF:1 290x358+1527+194
+wm geometry .sigmgr._PF:1 290x358+1529+194
+wm geometry .sigmgr._PF:1 290x358+1533+194
+wm geometry .sigmgr._PF:1 290x358+1538+194
+wm geometry .sigmgr._PF:1 290x358+1544+194
+wm geometry .sigmgr._PF:1 290x358+1549+194
+wm geometry .sigmgr._PF:1 290x358+1553+193
+wm geometry .sigmgr._PF:1 290x358+1556+193
+wm geometry .sigmgr._PF:1 290x358+1559+192
+wm geometry .sigmgr._PF:1 290x358+1561+192
+wm geometry .sigmgr._PF:1 290x358+1563+192
+wm geometry .sigmgr._PF:1 290x358+1566+192
+wm geometry .sigmgr._PF:1 290x358+1569+192
+wm geometry .sigmgr._PF:1 290x358+1573+192
+wm geometry .sigmgr._PF:1 290x358+1577+192
+wm geometry .sigmgr._PF:1 290x358+1581+193
+wm geometry .sigmgr._PF:1 290x358+1586+195
+wm geometry .sigmgr._PF:1 290x358+1589+197
+wm geometry .sigmgr._PF:1 290x358+1593+199
+wm geometry .sigmgr._PF:1 290x358+1595+201
+wm geometry .sigmgr._PF:1 290x358+1597+204
+wm geometry .sigmgr._PF:1 290x358+1599+210
+wm geometry .sigmgr._PF:1 290x358+1600+212
+wm geometry .sigmgr._PF:1 290x358+1600+217
+wm geometry .sigmgr._PF:1 290x358+1600+222
+wm geometry .sigmgr._PF:1 290x358+1602+229
+wm geometry .sigmgr._PF:1 290x358+1602+235
+wm geometry .sigmgr._PF:1 290x358+1602+240
+wm geometry .sigmgr._PF:1 290x358+1602+245
+wm geometry .sigmgr._PF:1 290x358+1599+251
+wm geometry .sigmgr._PF:1 290x358+1595+256
+wm geometry .sigmgr._PF:1 290x358+1588+262
+wm geometry .sigmgr._PF:1 290x358+1565+273
+wm geometry .sigmgr._PF:1 290x358+1543+279
+wm geometry .sigmgr._PF:1 290x358+1514+285
+wm geometry .sigmgr._PF:1 290x358+1495+285
+wm geometry .sigmgr._PF:1 290x358+1427+285
+wm geometry .sigmgr._PF:1 290x358+1390+285
+wm geometry .sigmgr._PF:1 290x358+1363+285
+wm geometry .sigmgr._PF:1 290x358+1348+285
+wm geometry .sigmgr._PF:1 290x358+1333+285
+wm geometry .sigmgr._PF:1 290x358+1312+280
+wm geometry .sigmgr._PF:1 290x358+1275+269
+wm geometry .sigmgr._PF:1 290x358+1233+258
+wm geometry .sigmgr._PF:1 290x358+1198+256
+wm geometry .sigmgr._PF:1 290x358+1177+254
+wm geometry .sigmgr._PF:1 290x358+1172+254
+wm geometry .sigmgr._PF:1 290x358+1170+254
+wm geometry .sigmgr._PF:1 290x358+1168+255
+wm geometry .sigmgr._PF:1 290x358+1166+259
+wm geometry .sigmgr._PF:1 290x358+1164+264
+wm geometry .sigmgr._PF:1 290x358+1163+268
+wm geometry .sigmgr._PF:1 290x358+1163+271
+wm geometry .sigmgr._PF:1 290x358+1163+270
+wm geometry .sigmgr._PF:1 290x358+1163+259
+wm geometry .sigmgr._PF:1 290x358+1161+246
+wm geometry .sigmgr._PF:1 290x358+1157+233
+wm geometry .sigmgr._PF:1 290x358+1155+231
+wm geometry .sigmgr._PF:1 290x358+1153+227
+wm geometry .sigmgr._PF:1 290x358+1148+227
+wm geometry .sigmgr._PF:1 290x358+1143+227
+wm geometry .sigmgr._PF:1 290x358+1133+227
+wm geometry .sigmgr._PF:1 290x358+1125+227
+wm geometry .sigmgr._PF:1 290x358+1115+227
+wm geometry .sigmgr._PF:1 290x358+1106+227
+wm geometry .sigmgr._PF:1 290x358+1098+227
+wm geometry .sigmgr._PF:1 290x358+1092+227
+wm geometry .sigmgr._PF:1 290x358+1088+228
+wm geometry .sigmgr._PF:1 290x358+1086+229
+wm geometry .sigmgr._PF:1 290x358+1082+230
+wm geometry .sigmgr._PF:1 290x358+1080+231
+wm geometry .sigmgr._PF:1 290x358+1076+233
+wm geometry .sigmgr._PF:1 290x358+1073+234
+wm geometry .sigmgr._PF:1 290x358+1070+236
+wm geometry .sigmgr._PF:1 290x358+1065+238
+wm geometry .sigmgr._PF:1 290x358+1063+240
+wm geometry .sigmgr._PF:1 290x358+1059+243
+wm geometry .sigmgr._PF:1 290x358+1056+245
+wm geometry .sigmgr._PF:1 290x358+1054+247
+wm geometry .sigmgr._PF:1 290x358+1051+250
+wm geometry .sigmgr._PF:1 290x358+1049+253
+wm geometry .sigmgr._PF:1 290x358+1047+256
+wm geometry .sigmgr._PF:1 290x358+1045+260
+wm geometry .sigmgr._PF:1 290x358+1045+263
+wm geometry .sigmgr._PF:1 290x358+1044+265
+wm geometry .sigmgr._PF:1 290x358+1044+267
+wm geometry .sigmgr._PF:1 290x358+1042+269
+wm geometry .sigmgr._PF:1 290x358+1041+270
+wm geometry .sigmgr._PF:1 290x358+1039+274
+wm geometry .sigmgr._PF:1 290x358+1038+275
+wm geometry .sigmgr._PF:1 290x358+1036+276
+wm geometry .sigmgr._PF:1 290x358+1031+276
+wm geometry .sigmgr._PF:1 290x358+1025+278
+wm geometry .sigmgr._PF:1 290x358+1020+278
+wm geometry .sigmgr._PF:1 290x358+1013+278
+wm geometry .sigmgr._PF:1 290x358+1010+278
+wm geometry .sigmgr._PF:1 290x358+1009+277
+wm geometry .sigmgr._PF:1 290x358+1014+275
+wm geometry .sigmgr._PF:1 290x358+1027+272
+wm geometry .sigmgr._PF:1 290x358+1052+266
+wm geometry .sigmgr._PF:1 290x358+1095+253
+wm geometry .sigmgr._PF:1 290x358+1140+233
+wm geometry .sigmgr._PF:1 290x358+1166+209
+wm geometry .sigmgr._PF:1 290x358+1171+200
+wm geometry .sigmgr._PF:1 290x358+1174+196
+wm geometry .sigmgr._PF:1 290x358+1174+195
+wm geometry .sigmgr._PF:1 290x358+1175+189
+wm geometry .sigmgr._PF:1 290x358+1177+185
+wm geometry .sigmgr._PF:1 290x358+1178+184
+wm geometry .sigmgr._PF:1 290x358+1178+182
+wm geometry .sigmgr._PF:1 290x358+1179+181
+wm geometry .sigmgr._PF:1 290x358+1183+181
+wm geometry .sigmgr._PF:1 290x358+1188+181
+wm geometry .sigmgr._PF:1 290x358+1196+179
+wm geometry .sigmgr._PF:1 290x358+1211+176
+wm geometry .sigmgr._PF:1 290x358+1245+173
+wm geometry .sigmgr._PF:1 290x358+1273+169
+wm geometry .sigmgr._PF:1 290x358+1278+166
+wm geometry .sigmgr._PF:1 290x358+1279+166
+wm geometry .sigmgr._PF:1 290x358+1280+166
+wm geometry .sigmgr._PF:1 290x358+1282+166
+wm geometry .sigmgr._PF:1 290x358+1283+165
+wm geometry .sigmgr._PF:1 290x358+1282+164
+wm geometry .sigmgr._PF:1 290x358+1277+164
+wm geometry .sigmgr._PF:1 290x358+1269+164
+wm geometry .sigmgr._PF:1 290x358+1262+164
+wm geometry .sigmgr._PF:1 290x358+1253+164
+wm geometry .sigmgr._PF:1 290x358+1247+164
+wm geometry .sigmgr._PF:1 290x358+1242+165
+wm geometry .sigmgr._PF:1 290x358+1237+167
+wm geometry .sigmgr._PF:1 290x358+1233+167
+wm geometry .sigmgr._PF:1 290x358+1231+168
+wm geometry .sigmgr._PF:1 290x358+1228+169
+wm geometry .sigmgr._PF:1 290x358+1227+169
+wm geometry .sigmgr._PF:1 290x358+1226+169
+wm geometry .sigmgr._PF:1 290x358+1223+170
+wm geometry .sigmgr._PF:1 290x358+1222+171
+wm geometry .sigmgr._PF:1 290x358+1219+173
+wm geometry .sigmgr._PF:1 290x358+1213+178
+wm geometry .sigmgr._PF:1 290x358+1207+182
+wm geometry .sigmgr._PF:1 290x358+1202+185
+wm geometry .sigmgr._PF:1 290x358+1196+189
+wm geometry .sigmgr._PF:1 290x358+1188+193
+wm geometry .sigmgr._PF:1 290x358+1181+195
+wm geometry .sigmgr._PF:1 290x358+1175+198
+wm geometry .sigmgr._PF:1 290x358+1172+199
+wm geometry .sigmgr._PF:1 290x358+1169+200
+wm geometry .sigmgr._PF:1 290x358+1166+201
+wm geometry .sigmgr._PF:1 290x358+1165+202
+wm geometry .sigmgr._PF:1 290x358+1163+203
+wm geometry .sigmgr 467x236+412+204
+wm geometry .sigmgr 467x236+421+248
+wm geometry .sigmgr 467x236+503+577
+wm geometry .sigmgr 467x236+515+761
+wm geometry .sigmgr 467x236+515+796
+wm geometry .sigmgr 467x236+515+804
+wm geometry .sigmgr 467x236+515+808
+wm geometry .sigmgr 467x236+515+811
+wm geometry .sigmgr 467x236+541+802
+wm geometry .sigmgr 467x236+628+769
+wm geometry .sigmgr 467x236+865+668
+wm geometry .sigmgr 467x236+989+598
+wm geometry .sigmgr 467x236+1035+542
+wm geometry .sigmgr 467x236+1055+494
+wm geometry .sigmgr 467x236+1079+429
+wm geometry .sigmgr 467x236+1083+386
+wm geometry .sigmgr 467x236+1083+348
+wm geometry .sigmgr 467x236+1061+325
+wm geometry .sigmgr 467x236+1039+292
+wm geometry .sigmgr 467x236+1015+280
+wm geometry .sigmgr 467x236+986+269
+wm geometry .sigmgr 467x236+892+245
+wm geometry .sigmgr 467x236+777+211
+wm geometry .sigmgr 467x236+623+178
+wm geometry .sigmgr 467x236+580+175
+wm geometry .sigmgr 467x236+577+175
+wm geometry .sigmgr 467x236+574+176
+wm geometry .sigmgr 467x236+571+178
+wm geometry .sigmgr 467x236+567+186
+wm geometry .sigmgr 467x236+564+196
+wm geometry .sigmgr 467x236+560+213
+wm geometry .sigmgr 467x236+549+230
+wm geometry .sigmgr 467x236+518+252
+wm geometry .sigmgr 467x236+485+260
+wm geometry .sigmgr 467x236+403+286
+wm geometry .sigmgr 467x236+334+299
+wm geometry .sigmgr 467x236+323+300
+wm geometry .sigmgr 467x236+321+301
+wm geometry .sigmgr 467x236+316+304
+wm geometry .sigmgr 467x236+313+305
+wm geometry .sigmgr 467x236+305+310
+wm geometry .sigmgr 467x236+293+316
+wm geometry .sigmgr 467x236+286+321
+wm geometry .sigmgr 467x236+281+325
+wm geometry .sigmgr 467x236+276+334
+wm geometry .sigmgr 467x236+272+349
+wm geometry .sigmgr 467x236+270+370
+wm geometry .sigmgr 467x236+270+377
+wm geometry .sigmgr 467x236+272+380
+wm geometry .sigmgr 467x236+275+383
+wm geometry .sigmgr 467x236+281+383
+wm geometry .sigmgr 467x236+302+383
+wm geometry .sigmgr 467x236+331+383
+wm geometry .sigmgr 467x236+384+370
+wm geometry .sigmgr 467x236+416+352
+wm geometry .sigmgr 467x236+440+335
+wm geometry .sigmgr 467x236+464+314
+wm geometry .sigmgr 467x236+473+306
+wm geometry .sigmgr 467x236+476+304
+wm geometry .sigmgr 467x236+479+304
+wm geometry .sigmgr 467x236+482+303
+wm geometry .sigmgr 467x236+487+302
+wm geometry .sigmgr 467x236+490+302
+wm geometry .sigmgr 467x236+497+302
+wm geometry .sigmgr 467x236+502+302
+wm geometry .sigmgr 467x236+508+307
+wm geometry .sigmgr 467x236+514+312
+wm geometry .sigmgr 467x236+520+317
+wm geometry .sigmgr 467x236+525+322
+wm geometry .sigmgr 467x236+535+331
+wm geometry .sigmgr 467x236+541+336
+wm geometry .sigmgr 467x236+547+341
+wm geometry .sigmgr 467x236+553+347
+wm geometry .sigmgr 467x236+554+350
+wm geometry .sigmgr 467x236+555+351
+wm geometry .sigmgr 467x236+556+352
+wm geometry .sigmgr 467x236+560+355
+wm geometry .sigmgr 467x236+580+363
+wm geometry .sigmgr 467x236+600+368
+wm geometry .sigmgr 467x236+614+372
+wm geometry .sigmgr 467x236+632+376
+wm geometry .sigmgr 467x236+642+380
+wm geometry .sigmgr 467x236+645+380
+wm geometry .sigmgr 467x236+646+380
+wm geometry .sigmgr 467x236+647+380
+wm geometry .sigmgr 467x236+649+380
+pf:read PF:1 v(data_in0)
+# WF:1:8
+Graph addsignal WF:1:8 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal7
+pf:read PF:1 v(we)
+# WF:1:9
+Graph addsignal WF:1:9 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal8
+ScopeSigMgr:Reload 0 {{(1) run_reg.tr0}}
+Graph:DSel
+Graph:Select Graph0
+Graph axisconfig {AxisY(0,0) AxisX(0)} -range {{0.4613080531573 1.590524347527} {97.45n 103.405n}}
+Graph:DSel
+wm geometry .sigmgr 467x236+769+393
+wm geometry .sigmgr 467x236+1058+434
+wm geometry .sigmgr 467x236+1267+460
+wm geometry .sigmgr 467x236+1434+481
+wm geometry .sigmgr 467x236+1529+494
+wm geometry .sigmgr 467x236+1577+502
+wm geometry .sigmgr 467x236+1594+502
+wm geometry .sigmgr 467x236+1601+502
+wm geometry .sigmgr 467x236+1606+503
+wm geometry .sigmgr 467x236+1615+504
+wm geometry .sigmgr 467x236+1634+504
+wm geometry .sigmgr 467x236+1662+504
+wm geometry .sigmgr 467x236+1689+504
+wm geometry .sigmgr 467x236+1714+504
+wm geometry .sigmgr 467x236+1729+504
+wm geometry .sigmgr 467x236+1733+501
+wm geometry .sigmgr 467x236+1733+497
+wm geometry .sigmgr 467x236+1733+492
+wm geometry .sigmgr 467x236+1731+485
+wm geometry .sigmgr 467x236+1726+477
+wm geometry .sigmgr 467x236+1721+468
+wm geometry .sigmgr 467x236+1718+461
+wm geometry .sigmgr 467x236+1715+455
+wm geometry .sigmgr 467x236+1711+447
+wm geometry .sigmgr 467x236+1707+440
+wm geometry .sigmgr 467x236+1699+430
+wm geometry .sigmgr 467x236+1691+417
+wm geometry .sigmgr 467x236+1683+407
+wm geometry .sigmgr 467x236+1678+400
+wm geometry .sigmgr 467x236+1675+395
+wm geometry .sigmgr 467x236+1670+394
+wm geometry .sigmgr 467x236+1656+388
+wm geometry .sigmgr 467x236+1643+382
+wm geometry .sigmgr 467x236+1628+379
+wm geometry .sigmgr 467x236+1614+373
+wm geometry .sigmgr 467x236+1595+368
+wm geometry .sigmgr 467x236+1586+365
+wm geometry .sigmgr 467x236+1584+363
+wm geometry .sigmgr 467x236+1579+362
+wm geometry .sigmgr 467x236+1575+360
+wm geometry .sigmgr 467x236+1571+358
+wm geometry .sigmgr 467x236+1569+357
+wm geometry .sigmgr 467x236+1566+356
+wm geometry .sigmgr 467x236+1564+356
+wm geometry .sigmgr 467x236+1560+353
+wm geometry .sigmgr 467x236+1559+353
+wm geometry .sigmgr 467x236+1557+352
+wm geometry .sigmgr 467x236+1556+352
+wm geometry .sigmgr 467x236+1555+352
+wm geometry .sigmgr 467x236+1554+352
+wm geometry .sigmgr 467x236+1552+351
+wm geometry .sigmgr 467x236+1551+351
+wm geometry .sigmgr 467x236+1550+351
+wm geometry .sigmgr 467x236+1549+350
+wm geometry .sigmgr 467x236+1548+349
+wm geometry .sigmgr 467x236+1547+348
+wm geometry .sigmgr 467x236+1544+347
+wm geometry .sigmgr 467x236+1543+346
+wm geometry .sigmgr 467x236+1540+344
+wm geometry .sigmgr._PF:1 290x358+1178+212
+wm geometry .sigmgr._PF:1 290x358+1212+228
+wm geometry .sigmgr._PF:1 290x358+1242+235
+wm geometry .sigmgr._PF:1 290x358+1250+236
+wm geometry .sigmgr._PF:1 290x358+1289+238
+wm geometry .sigmgr._PF:1 290x358+1311+238
+wm geometry .sigmgr._PF:1 290x358+1344+238
+wm geometry .sigmgr._PF:1 290x358+1358+238
+wm geometry .sigmgr._PF:1 290x358+1375+238
+wm geometry .sigmgr._PF:1 290x358+1391+236
+wm geometry .sigmgr._PF:1 290x358+1407+232
+wm geometry .sigmgr._PF:1 290x358+1427+228
+wm geometry .sigmgr._PF:1 290x358+1435+228
+wm geometry .sigmgr._PF:1 290x358+1438+227
+wm geometry .sigmgr._PF:1 290x358+1440+226
+wm geometry .sigmgr._PF:1 290x358+1446+224
+wm geometry .sigmgr._PF:1 290x358+1458+222
+wm geometry .sigmgr._PF:1 290x358+1465+222
+wm geometry .sigmgr._PF:1 290x358+1472+203
+wm geometry .sigmgr._PF:1 290x358+1480+195
+wm geometry .sigmgr._PF:1 290x358+1481+194
+wm geometry .sigmgr._PF:1 290x358+1483+191
+wm geometry .sigmgr._PF:1 290x358+1484+190
+wm geometry .sigmgr._PF:1 290x358+1485+189
+wm geometry .sigmgr._PF:1 290x358+1487+191
+wm geometry .sigmgr._PF:1 290x358+1506+203
+wm geometry .sigmgr._PF:1 290x358+1566+248
+wm geometry .sigmgr._PF:1 290x358+1701+313
+wm geometry .sigmgr._PF:1 290x358+1770+339
+wm geometry .sigmgr._PF:1 290x358+1784+342
+wm geometry .sigmgr._PF:1 290x358+1785+343
+wm geometry .sigmgr._PF:1 290x358+1786+343
+wm geometry .sigmgr._PF:1 290x358+1787+343
+wm geometry .sigmgr._PF:1 290x358+1789+343
+wm geometry .sigmgr._PF:1 290x358+1792+344
+wm geometry .sigmgr._PF:1 290x358+1794+344
+wm geometry .sigmgr._PF:1 290x358+1795+344
+wm geometry .sigmgr._PF:1 290x358+1796+344
+wm geometry .sigmgr._PF:1 290x358+1796+338
+wm geometry .sigmgr._PF:1 290x358+1786+326
+wm geometry .sigmgr._PF:1 290x358+1740+295
+wm geometry .sigmgr._PF:1 290x358+1717+286
+wm geometry .sigmgr._PF:1 290x358+1700+284
+wm geometry .sigmgr._PF:1 290x358+1696+284
+wm geometry .sigmgr._PF:1 290x358+1694+284
+wm geometry .sigmgr._PF:1 290x358+1693+284
+wm geometry .sigmgr._PF:1 290x358+1691+282
+wm geometry .sigmgr._PF:1 290x358+1690+282
+wm geometry .sigmgr._PF:1 290x358+1686+282
+wm geometry .sigmgr._PF:1 290x358+1684+282
+wm geometry .sigmgr._PF:1 290x358+1680+282
+wm geometry .sigmgr._PF:1 290x358+1675+280
+wm geometry .sigmgr._PF:1 290x358+1667+276
+wm geometry .sigmgr._PF:1 290x358+1658+273
+wm geometry .sigmgr._PF:1 290x358+1651+270
+wm geometry .sigmgr._PF:1 290x358+1647+267
+wm geometry .sigmgr._PF:1 290x358+1645+268
+wm geometry .sigmgr._PF:1 290x358+1640+269
+wm geometry .sigmgr._PF:1 290x358+1629+269
+wm geometry .sigmgr._PF:1 290x358+1588+269
+wm geometry .sigmgr._PF:1 290x358+1547+263
+wm geometry .sigmgr._PF:1 290x358+1444+253
+wm geometry .sigmgr._PF:1 290x358+1371+250
+wm geometry .sigmgr._PF:1 290x358+1260+233
+wm geometry .sigmgr._PF:1 290x358+1120+222
+wm geometry .sigmgr._PF:1 290x358+903+171
+wm geometry .sigmgr._PF:1 290x358+740+154
+wm geometry .sigmgr._PF:1 290x358+719+151
+wm geometry .sigmgr._PF:1 290x358+718+151
+pf:read PF:2 v(net78)
+# WF:2:10
+Graph addsignal WF:2:10 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal18
+Graph:DSel
+Graph:Select Graph0
+wm geometry .sigmgr._PF:1 290x358+719+151
+wm geometry .sigmgr._PF:1 290x358+731+153
+wm geometry .sigmgr._PF:1 290x358+742+170
+wm geometry .sigmgr._PF:1 290x358+756+194
+wm geometry .sigmgr._PF:1 290x358+764+214
+wm geometry .sigmgr._PF:1 290x358+766+233
+wm geometry .sigmgr._PF:1 290x358+773+282
+wm geometry .sigmgr._PF:1 290x358+778+360
+wm geometry .sigmgr._PF:1 290x358+778+401
+wm geometry .sigmgr._PF:1 290x358+778+402
+wm geometry .sigmgr._PF:1 290x358+777+403
+wm geometry .sigmgr._PF:1 290x358+773+401
+wm geometry .sigmgr._PF:1 290x358+771+399
+Graph:DSel
+Graph axisconfig AxisX(0) -range {97.048403484n 97.792564905n}
+Graph:DSel
+Graph axisconfig AxisY(9,0) -range {0.13392437645857 -0.14063017354505}
+Graph axisconfig AxisY(9,0) -range {0.10527783591971 -0.089567328598989}
+Graph axisconfig AxisY(9,0) -range {0.062533889035679 -0.052601889998096}
+Graph axisconfig AxisY(9,0) -range {0.031973521723022 -0.021166068600259}
+Graph axisconfig AxisY(9,0) -range {0.020415060055118 -0.019439632687343}
+Graph axisconfig AxisY(9,0) -range {0.0071928187748077 -0.015834337031947}
+Graph axisconfig AxisY(9,0) -range {-0.0041894410157928 -0.016145848838531}
+Graph:DSel
+pf:read PF:2 v(data_in0)
+# WF:2:6
+Graph addsignal WF:2:6 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal19
+pf:read PF:2 v(data_in1)
+# WF:2:11
+Graph addsignal WF:2:11 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal20
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal18 add
+# Signal18
+Graph itemselect Signal18 add
+# Signal18
+Graph delsignal selected
+Graph:DSel
+Graph itemselect Signal16 add
+# Signal16
+Graph delsignal selected
+Graph:DSel
+Graph itemselect Signal15 add
+# Signal15
+Graph:DSel
+Graph itemselect Signal13 add
+# Signal13
+Graph delsignal selected
+Graph:DSel
+Graph itemselect Signal12 add
+# Signal12
+Graph delsignal selected
+Graph:DSel
+Graph:DSel
+Graph itemselect Signal11 add
+# Signal11
+Graph:DSel
+Graph:DSel
+wm geometry .sigmgr._PF:1 290x358+769+398
+wm geometry .sigmgr._PF:1 290x358+628+419
+wm geometry .sigmgr._PF:1 290x358+441+478
+wm geometry .sigmgr._PF:1 290x358+431+485
+wm geometry .sigmgr._PF:1 290x358+428+489
+wm geometry .sigmgr._PF:1 290x358+423+494
+wm geometry .sigmgr._PF:1 290x358+412+501
+wm geometry .sigmgr._PF:1 290x358+402+510
+wm geometry .sigmgr._PF:1 290x358+388+522
+wm geometry .sigmgr._PF:1 290x358+381+528
+wm geometry .sigmgr._PF:1 290x358+370+537
+wm geometry .sigmgr._PF:1 290x358+362+542
+wm geometry .sigmgr._PF:1 290x358+361+544
+wm geometry .sigmgr._PF:1 290x358+359+546
+wm geometry .sigmgr._PF:1 290x358+357+552
+wm geometry .sigmgr._PF:1 290x358+353+558
+wm geometry .sigmgr._PF:1 290x358+352+561
+wm geometry .sigmgr._PF:1 290x358+350+564
+wm geometry .sigmgr._PF:1 290x358+349+565
+Graph:DSel
+pf:read PF:2 v(clk1)
+# WF:2:12
+Graph addsignal WF:2:12 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal21
+Graph:Select Graph0
+Graph:DSel
+Graph itemselect Signal9 add
+# Signal9
+Graph delsignal selected
+Graph:DSel
+Graph itemselect Signal10 add
+# Signal10
+Graph delsignal selected
+Graph:DSel
+Graph itemselect Signal11 add
+# Signal11
+Graph delsignal selected
+Graph:DSel
+ScopeSigMgr:Reload 0 {{(1) run_reg.tr0}}
+GrXY:NewGraph
+# Graph1
+pf:read PF:3 v(data_out1)
+# WF:3:1
+Graph addsignal WF:3:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+pf:read PF:3 v(clk)
+# WF:3:2
+Graph addsignal WF:3:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+pf:read PF:3 v(addr_wr0)
+# WF:3:3
+Graph addsignal WF:3:3 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal2
+pf:read PF:3 v(addr_wr1)
+# WF:3:4
+Graph addsignal WF:3:4 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal3
+Mdi:FullSize
+pf:read PF:3 v(we)
+# WF:3:5
+Graph addsignal WF:3:5 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal4
+pf:read PF:3 v(re)
+# WF:3:6
+Graph addsignal WF:3:6 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal5
+pf:read PF:3 v(data_in1)
+# WF:3:7
+Graph addsignal WF:3:7 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal6
+Graph:DSel
+Graph:Select Graph1
+Graph axisconfig AxisX(0) -range {870.478p 9.92874n}
+Graph:DSel
+Graph itemselect Signal6 add
+# Signal6
+Graph sigconfig {Signal6 Signal2 Signal3 Signal4 Signal5} -regswap {2 3 4 5 6}
+wm geometry .sigmgr._PF:1 290x358+349+563
+wm geometry .sigmgr._PF:1 290x358+358+540
+wm geometry .sigmgr._PF:1 290x358+381+508
+wm geometry .sigmgr._PF:1 290x358+472+426
+wm geometry .sigmgr._PF:1 290x358+514+402
+wm geometry .sigmgr._PF:1 290x358+609+363
+wm geometry .sigmgr._PF:1 290x358+759+302
+wm geometry .sigmgr._PF:1 290x358+883+254
+wm geometry .sigmgr._PF:1 290x358+986+211
+wm geometry .sigmgr._PF:1 290x358+1012+201
+wm geometry .sigmgr._PF:1 290x358+1015+201
+wm geometry .sigmgr._PF:1 290x358+1017+202
+wm geometry .sigmgr._PF:1 290x358+1018+203
+wm geometry .sigmgr._PF:1 290x358+1019+206
+wm geometry .sigmgr._PF:1 290x358+1021+209
+wm geometry .sigmgr._PF:1 290x358+1023+212
+wm geometry .sigmgr._PF:1 290x358+1025+214
+wm geometry .sigmgr._PF:1 290x358+1027+216
+wm geometry .sigmgr._PF:1 290x358+1029+218
+wm geometry .sigmgr._PF:1 290x358+1032+221
+wm geometry .sigmgr._PF:1 290x358+1034+223
+wm geometry .sigmgr._PF:1 290x358+1037+226
+wm geometry .sigmgr._PF:1 290x358+1038+227
+wm geometry .sigmgr._PF:1 290x358+1039+228
+wm geometry .sigmgr._PF:1 290x358+1039+229
+wm geometry .sigmgr._PF:1 290x358+1040+230
+wm geometry .sigmgr._PF:1 290x358+1042+232
+Graph:DSel
+pf:read PF:3 v(data_in0)
+# WF:3:8
+Graph addsignal WF:3:8 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal7
+pf:read PF:3 v(data_out0)
+# WF:3:9
+Graph addsignal WF:3:9 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal8
+ScopeSigMgr:Unload 0 {{(1) run_reg.tr0}}
+Graph1 delsignal Signal0
+Graph1 delsignal Signal1
+Graph1 delsignal Signal2
+Graph1 delsignal Signal3
+Graph1 delsignal Signal4
+Graph1 delsignal Signal5
+Graph1 delsignal Signal6
+Graph1 delsignal Signal7
+Graph1 delsignal Signal8
+wm geometry .sigmgr 467x236+1550+352

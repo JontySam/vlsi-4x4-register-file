@@ -1,0 +1,82 @@
+****** HSPICE -- R-2020.12-3 linux64 (Mar 07 2021 6917263) ******
+Input File: run_mux.sp
+lic:
+lic: FLEXlm: SDK_12.9
+lic: USER:   chint078             HOSTNAME: ece-sion
+lic: HOSTID: 509a4c452417         PID:      19969
+lic: Using FLEXlm license file:
+lic: 27020@synopsys.ece.umn.edu
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 19-dec-2026/2024.09
+lic: 2(in_use)/50(total) FLOATING license(s) on SERVER 27020@synopsys.ece.umn.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 2.03E-01
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/ad
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/behave
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/bjt
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/burr_brn
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/comlinear
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/dio
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/fet
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/lin_tech
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/pci
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/signet
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/ti
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/tline
+       option search = /home/apps/common/hspice/2020.12/hspice/R-2020.12-3/hspice/parts/xilinx
+       option post
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmipath = /home/vlsilab2/TSMCHOME/Executable_Package/Colla
+                         terals/Tech/SPICE/N16ADFP_SPICE_MODEL/n16adfp_sp
+                         ice_model_v1d0_dir
+       option etmiusrinput = /home/vlsilab2/TSMCHOME/Executable_Package/Colla
+                         terals/Tech/SPICE/N16ADFP_SPICE_MODEL/n16adfp_sp
+                         ice_model_v1d0_dir
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+       option tmiflag =     2.01
+       option modmonte =     1.00
+ init: end read circuit files, cpu clock= 2.17E-01 peak memory=     480 mb
+ init: begin check errors, cpu clock= 2.17E-01
+ init: end check errors, cpu clock= 3.28E-01 peak memory=     483 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 3.28E-01
+       establish matrix -- done, cpu clock= 3.28E-01 peak memory=     483 mb
+       re-order matrix -- done, cpu clock= 3.28E-01 peak memory=     483 mb
+ init: end setup matrix, cpu clock= 3.34E-01 peak memory=     483 mb
+ dcop: begin dcop, cpu clock= 3.35E-01
+ dcop: end dcop, cpu clock= 3.43E-01 peak memory=     483 mb tot_iter=       3
+ output: run_mux.tr0
+ sweep: tran tran0    begin, stop_t=  1.00E-08 #sweeps=**** cpu clock= 3.45E-01
+ tran: time= 1.0052E-09 tot_iter=      76 conv_iter=      36 cpu clock= 3.51E-01
+ tran: time= 2.0469E-09 tot_iter=     144 conv_iter=      68 cpu clock= 3.56E-01
+ tran: time= 3.0026E-09 tot_iter=     209 conv_iter=      99 cpu clock= 3.60E-01
+ tran: time= 4.0007E-09 tot_iter=     274 conv_iter=     130 cpu clock= 3.65E-01
+ tran: time= 5.0073E-09 tot_iter=     327 conv_iter=     156 cpu clock= 3.68E-01
+ tran: time= 6.0200E-09 tot_iter=     382 conv_iter=     182 cpu clock= 3.72E-01
+ tran: time= 7.0600E-09 tot_iter=     449 conv_iter=     214 cpu clock= 3.76E-01
+ tran: time= 8.1000E-09 tot_iter=     516 conv_iter=     246 cpu clock= 3.81E-01
+ tran: time= 9.0156E-09 tot_iter=     581 conv_iter=     277 cpu clock= 3.85E-01
+ tran: time= 1.0000E-08 tot_iter=     648 conv_iter=     309 cpu clock= 3.89E-01
+ sweep: tran tran0    end, cpu clock= 3.89E-01 peak memory=     483 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

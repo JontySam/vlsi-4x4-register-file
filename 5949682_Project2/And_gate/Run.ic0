@@ -1,0 +1,20 @@
+* "simulator" "HSPICE" 
+* "version" "R-2020.12-3 linux64"
+* "format" "HSP"
+* "rundate" "01:35:05 04/06/2025 "
+* "netlist" "Run.sp "
+* "runtitle" "** run inverter file"
+* time =    0.            
+* temperature =   25.0000        
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc=   1.0000p       
+.nodeset
++ a =   0.            
++ b =   0.            
++ net1 = 799.9999m       
++ net2 =  37.0074m       
++ vdd = 800.0000m       
++ vss =   0.            
++ y = 502.9596n       
+***   END: Saved Operating Point ***                     

@@ -1,0 +1,156 @@
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/inverter/runinv.tr0 1 openonly
+# PF:1
+wm geometry .sigmgr._PF:1 290x358+1280+540
+pf:read PF:1 v(y)
+# WF:1:1
+Graph addsignal WF:1:1 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal0
+Mdi:ArrangeIcons
+wm geometry . 900x785+13+102
+Mdi:ArrangeIcons
+wm geometry . 900x785+97+170
+Mdi:ArrangeIcons
+wm geometry . 900x785+133+179
+Mdi:ArrangeIcons
+wm geometry . 900x785+138+179
+Mdi:ArrangeIcons
+wm geometry . 900x785+158+179
+Mdi:ArrangeIcons
+wm geometry . 900x785+240+179
+Mdi:ArrangeIcons
+wm geometry . 900x785+335+213
+Mdi:ArrangeIcons
+wm geometry . 900x785+394+218
+Mdi:ArrangeIcons
+wm geometry . 900x785+454+218
+Mdi:ArrangeIcons
+wm geometry . 900x785+525+221
+Mdi:ArrangeIcons
+wm geometry . 900x785+601+221
+Mdi:ArrangeIcons
+wm geometry . 900x785+678+221
+Mdi:ArrangeIcons
+wm geometry . 900x785+791+221
+Mdi:ArrangeIcons
+wm geometry . 900x785+868+221
+Mdi:ArrangeIcons
+wm geometry . 900x785+934+221
+Mdi:ArrangeIcons
+wm geometry . 900x785+996+218
+Mdi:ArrangeIcons
+wm geometry . 900x785+1056+217
+Mdi:ArrangeIcons
+wm geometry . 900x785+1115+217
+Mdi:ArrangeIcons
+wm geometry . 900x785+1160+189
+Mdi:ArrangeIcons
+wm geometry . 900x785+1265+159
+Mdi:ArrangeIcons
+wm geometry . 900x785+1270+155
+Mdi:ArrangeIcons
+wm geometry . 900x785+1270+154
+Mdi:ArrangeIcons
+wm geometry . 900x785+1270+143
+Mdi:ArrangeIcons
+wm geometry . 900x785+1270+129
+Mdi:ArrangeIcons
+wm geometry . 900x785+1269+112
+Mdi:ArrangeIcons
+wm geometry . 900x785+1254+97
+Mdi:ArrangeIcons
+wm geometry . 900x785+1236+87
+Mdi:ArrangeIcons
+wm geometry . 900x785+1220+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1208+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1193+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1179+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1174+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1171+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1167+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1163+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1162+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1143+84
+Mdi:ArrangeIcons
+wm geometry . 900x785+1139+83
+Mdi:ArrangeIcons
+wm geometry . 900x785+1137+83
+Mdi:ArrangeIcons
+wm geometry . 900x785+1131+81
+Mdi:ArrangeIcons
+wm geometry . 900x785+1129+81
+Mdi:ArrangeIcons
+wm geometry . 900x785+1122+80
+Mdi:ArrangeIcons
+wm geometry . 900x785+1119+79
+Mdi:ArrangeIcons
+wm geometry . 900x785+1111+79
+Mdi:ArrangeIcons
+wm geometry . 900x785+1096+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1075+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1053+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1037+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1025+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1015+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1010+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1007+75
+Mdi:ArrangeIcons
+wm geometry . 900x785+1006+75
+pf:read PF:1 v(a)
+# WF:1:2
+Graph addsignal WF:1:2 -region new -yview real(y) -xview real(x) -tracehi 2
+# Signal1
+Mdi:FullSize
+wm geometry .sigmgr._PF:1 290x358+1273+533
+wm geometry .sigmgr._PF:1 290x358+1305+539
+wm geometry .sigmgr._PF:1 290x358+1382+542
+wm geometry .sigmgr._PF:1 290x358+1467+542
+wm geometry .sigmgr._PF:1 290x358+1562+542
+wm geometry .sigmgr._PF:1 290x358+1625+542
+wm geometry .sigmgr._PF:1 290x358+1656+535
+wm geometry .sigmgr._PF:1 290x358+1665+535
+wm geometry .sigmgr._PF:1 290x358+1671+535
+wm geometry .sigmgr._PF:1 290x358+1677+535
+wm geometry .sigmgr._PF:1 290x358+1685+516
+wm geometry .sigmgr._PF:1 290x358+1700+510
+wm geometry .sigmgr._PF:1 290x358+1720+502
+wm geometry .sigmgr._PF:1 290x358+1742+492
+wm geometry .sigmgr._PF:1 290x358+1770+479
+wm geometry .sigmgr._PF:1 290x358+1799+465
+wm geometry .sigmgr._PF:1 290x358+1822+450
+wm geometry .sigmgr._PF:1 290x358+1841+435
+wm geometry .sigmgr._PF:1 290x358+1853+431
+wm geometry .sigmgr._PF:1 290x358+1871+422
+wm geometry .sigmgr._PF:1 290x358+1900+406
+wm geometry .sigmgr._PF:1 290x358+1918+403
+wm geometry .sigmgr._PF:1 290x358+1931+402
+wm geometry .sigmgr._PF:1 290x358+1943+397
+wm geometry .sigmgr._PF:1 290x358+1948+397
+wm geometry .sigmgr._PF:1 290x358+1952+396
+wm geometry .sigmgr._PF:1 290x358+1956+394
+wm geometry .sigmgr._PF:1 290x358+1961+394
+wm geometry .sigmgr._PF:1 290x358+1966+394
+wm geometry .sigmgr._PF:1 290x358+1969+394
+wm geometry .sigmgr._PF:1 290x358+1973+394
+wm geometry .sigmgr._PF:1 290x358+1976+394
+wm geometry .sigmgr._PF:1 290x358+1979+395
+wm geometry .sigmgr._PF:1 290x358+1981+395
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/inverter/runinv.tr0 1 replace
+# PF:2
+ScopeSigMgr:loadpffile /home/class/chint078/tsmc16_chint078/VD2_PROJECT2/inverter/runinv.tr0 1 replace
+# PF:3
